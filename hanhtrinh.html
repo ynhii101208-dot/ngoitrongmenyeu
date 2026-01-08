@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bản đồ hành trình học tập</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            color: #ff7a18;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        .map {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 50px;
+        }
+
+        .step {
+            width: 260px;
+            background: white;
+            border-radius: 25px;
+            padding: 25px;
+            box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .step:hover {
+            transform: scale(1.05);
+        }
+
+        .step span {
+            font-size: 45px;
+        }
+
+        .step h3 {
+            margin: 15px 0 10px;
+            color: #ff7a18;
+        }
+
+        .step p {
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .mission {
+            margin: 40px auto;
+            max-width: 800px;
+            background: rgba(255,255,255,0.95);
+            padding: 35px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .mission h2 {
+            color: #ff7a18;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 14px 30px;
+            font-size: 16px;
+            border: none;
+            border-radius: 30px;
+            background: #ff7a18;
+            color: white;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #e86c00;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #666;
+            background: rgba(255,255,255,0.8);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🧭 Bản Đồ Hành Trình Học Tập</h1>
+    <p>Mỗi người học là một nhà thám hiểm tri thức</p>
+</header>
+
+<div class="map">
+    <div class="step">
+        <span>🎯</span>
+        <h3>Xác định mục tiêu</h3>
+    <p>Trước khi bắt đầu học, người học cần xác định rõ mục tiêu cụ thể cho từng buổi học.</p>
+    <p>Mục tiêu giúp định hướng nội dung cần tiếp thu và tránh học lan man, dàn trải.</p>
+    <p>Mục tiêu nên phù hợp với năng lực của bản thân và có thời gian hoàn thành rõ ràng.</p>
+    <p>Ví dụ: hiểu bài học hôm nay, làm được bài tập vận dụng.</p>
+    <p>Khi có mục tiêu rõ ràng, việc học sẽ trở nên chủ động và hiệu quả hơn.</p>
+    </div>
+
+    <div class="step">
+        <span>📘</span>
+        <h3>Tập trung và tiếp thu chủ động</h3>
+        <p>Trong quá trình học, cần giữ sự tập trung cao độ, tránh bị phân tán bởi điện thoại hay mạng xã hội.</p>
+    <p>Người học nên nghe giảng, đọc tài liệu kết hợp ghi chép những ý chính.</p>
+    <p>Chủ động đặt câu hỏi để hiểu rõ bản chất vấn đề thay vì học thuộc máy móc.</p>
+    <p>Việc liên hệ kiến thức với thực tế giúp bài học trở nên sinh động hơn.</p>
+    <p>Học tập chủ động giúp ghi nhớ lâu và hiểu sâu kiến thức.</p>
+    </div>
+
+    <div class="step">
+        <span>📝</span>
+        <h3> Luyện tập và củng cố kiến thức</h3>
+         <p>Sau khi tiếp thu lý thuyết, người học cần luyện tập thông qua bài tập và thực hành.</p>
+    <p>Luyện tập giúp phát hiện những phần chưa hiểu để kịp thời bổ sung.</p>
+    <p>Có thể củng cố kiến thức bằng cách vẽ sơ đồ tư duy hoặc tóm tắt bài học.</p>
+    <p>Việc áp dụng kiến thức vào các tình huống thực tế sẽ nâng cao khả năng ghi nhớ.</p>
+    <p>Đây là bước quan trọng để biến kiến thức thành kỹ năng.</p>
+
+    </div>
+
+    <div class="step">
+        <span>🚀</span>
+        <h3>Ôn tập và tự đánh giá</h3>
+        <p>Ôn tập thường xuyên giúp kiến thức không bị quên theo thời gian.</p>
+    <p>Người học nên ôn theo chu kỳ và hệ thống lại các nội dung đã học.</p>
+    <p>Tự kiểm tra bằng cách làm đề hoặc trình bày lại bài học bằng lời của mình.</p>
+    <p>Qua đó, mỗi người có thể đánh giá mức độ hiểu bài của bản thân.</p>
+    <p>Từ kết quả đánh giá, người học điều chỉnh phương pháp học cho phù hợp hơn.</p>
+    </div>
+</div>
+
+<div class="mission">
+    <h2>🎒 Nhiệm vụ hôm nay</h2>
+    <p>
+        ✔ Học 1 điều mới  
+        <br>✔ Ghi lại 1 câu hỏi thú vị  
+        <br>✔ Chia sẻ kiến thức với ít nhất 1 người
+    </p>
+   <a href="hoatdong2tl.html">
+    <button> Hoàn thành nhiệm vụ</button>
+</a>
+</div>
+
+<footer>
+    © 2026 | Trang HTML sáng tạo về hoạt động học tập | Thiết kế bởi Hoa Quả ✨
+</footer>
+
+</body>
+</html>

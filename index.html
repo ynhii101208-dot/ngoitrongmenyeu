@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Ngôi trường mến yêu</title>
+  <link rel="stylesheet" href="css/styles.css">
+<style>
+a{text-decoration:none; color:black}
+.hero-banner {
+  height: 100vh;
+  background: url("HINH/hvn.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+/* Lớp phủ tối */
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.7);
+  width: 100%;
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* LOGO TRÒN TRẮNG Ở GIỮA */
+.hero-logo {
+  width: 130px;
+  height: 130px;
+  background: white;
+  border-radius: 50%;
+  padding: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 30px rgba(255,255,255,0.6);
+}
+
+.hero-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* TIÊU ĐỀ LỚN */
+.hero-title {
+  font-size: 3.2em;
+  letter-spacing: 2px;
+  margin: 10px 0 15px;
+  color: #ffffff;
+}
+
+/* LỚP & NHÓM */
+.hero-sub p {
+  margin: 3px 0;
+  font-size: 1.2em;
+  color: #ffffff;
+}
+
+/* KHẨU HIỆU MÀU VÀNG */
+.hero-slogan {
+  margin-top: 25px;
+  font-size: 1.4em;
+  font-style: italic;
+  color: #ffd700;
+  text-shadow: 0 0 10px rgba(255,215,0,0.6);
+}
+
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="particles"></div>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Trang chủ</a></li>
+
+      <li><a href="hoatdong.html">Hoạt động</a></li>
+
+
+      <li><a href="monhoc.html">Môn học</a></li>
+      <li><a href="tailieu.html">Tài liệu</a></li>
+      <li><a href="dangky.html">Đăng ký</a></li>
+    </ul>
+
+    <button id="menu-toggle" class="menu-toggle">☰</button>
+  </nav>
+</header>
+<section class="hero-banner">
+  <div class="hero-overlay">
+
+    <!-- LOGO TRÒN Ở GIỮA -->
+    <div class="hero-logo">
+      <img src="HINH/logo.png" alt="Logo Trường THPT Huỳnh Văn Nghệ">
+    </div>
+
+    <!-- TIÊU ĐỀ -->
+    <h1 class="hero-title">NGÔI TRƯỜNG MẾN YÊU</h1>
+
+    <!-- LỚP & NHÓM -->
+    <div class="hero-sub">
+      <p>Lớp: 12.5</p>
+      <p>Nhóm: Nhóm 4.1 </p>
+    </div>
+
+    <!-- KHẨU HIỆU -->
+    <div class="hero-slogan">
+      “Nơi chắp cánh ước mơ – Ươm mầm tương lai”
+    </div>
+
+  </div>
+</section>
+
+
+<main class="container">
+<section class="hero">
+<h2>Chào mừng đến với ngôi trường mến yêu</h2>
+<p>Trang web giới thiệu hoạt động, môn học và tài nguyên của trường — do nhóm thực hiện.</p>
+</section>
+
+
+<section class="video-section">
+<h3>Video giới thiệu nhóm và trường</h3>
+<video controls width="720" src="VIDEO/school.mp4">Trình duyệt của bạn không hỗ trợ thẻ video.</video>
+</section>
+
+
+<section class="media">
+<h3>Hình ảnh tiêu biểu</h3>
+<div class="gallery">
+<img src="HINH/anh1.jpg" alt="Ảnh 1" />
+<img src="HINH/anh2.jpg" alt="Ảnh 2" />
+<img src="HINH/anh3.jpg" alt="Ảnh 3" />
+</div>
+</section>
+
+
+<section class="intro-stack">
+
+  <!-- Ô giới thiệu trường -->
+  <div class="card big-card school-card">
+    <h3>Giới thiệu trường</h3>
+    <p>
+      Trường THPT Huỳnh Văn Nghệ là môi trường học tập thân thiện, 
+      sáng tạo và hiện đại, nơi học sinh được phát triển toàn diện
+      về tri thức, kỹ năng và nhân cách.
+    </p>
+  <div class="slider-box">
+  <button class="btn prev" onclick="prevSlide()">❮</button>
+
+  <div class="slider-window">
+    <div class="slider-track" id="sliderTrack">
+      <img src="HINH/lop1.jpg" alt="">
+      <img src="HINH/lop2.jpg" alt="">
+      <img src="HINH/lop3.jpg" alt="">
+      <img src="HINH/lop4.jpg" alt="">
+	  <img src="HINH/lop5.jpg" alt="">
+      <img src="HINH/lop6.jpg" alt="">
+      <img src="HINH/lop7.jpg" alt="">
+      <img src="HINH/lop8.jpg" alt="">
+	  <img src="HINH/lop9.jpg" alt="">
+    </div>
+  </div>
+
+  <button class="btn next" onclick="nextSlide()">❯</button>
+</div>
+
+  <div class="card big-card members-card">
+    <h3>Thành viên nhóm</h3>
+
+    <div class="members-content">
+      <img src="HINH/nhom.jpg" alt="Ảnh nhóm" class="member-img">
+
+      <ol>
+        <li>Phạm Huỳnh Yến Nhi</li>
+        <li>Ngô Huỳnh Gia Long</li>
+        <li>Võ Nguyễn Anh Thái</li>
+        <li>Nguyễn Trần Thảo My</li>
+        <li>Lê Tâm Như</li>
+        <li>Vương Mạnh Tường</li>
+      </ol>
+    </div>
+  </div>
+
+</section>
+
+
+
+</main>
+<!-- ===== GOOGLE MAP ===== -->
+<section class="map-section">
+  <h3>📍 Địa chỉ trường</h3>
+
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2074.259438394575!2d106.79814242239918!3d11.062536399157514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3174c4bed03cdaab%3A0xd1736496309c42ad!2zVHLGsOG7nW5nIFRIUFQgSHXhu7NuaCBWxINuIE5naOG7hw!5e0!3m2!1svi!2s!4v1766476184264!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+
+<!-- ===== FORM PHẢN HỒI ===== -->
+<section class="feedback-section">
+  <h3>📝 Ý kiến phản hồi</h3>
+
+  <form>
+    <label>
+      Họ và tên:
+      <input type="text" placeholder="Nhập họ tên" required>
+    </label>
+
+    <label>
+      Email:
+      <input type="email" placeholder="example@gmail.com">
+    </label>
+
+    <label>
+      Nội dung phản hồi:
+      <textarea rows="4" placeholder="Nhập ý kiến của bạn..."></textarea>
+    </label>
+
+    <button type="submit">Gửi phản hồi</button>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <h4>Ngôi trường mến yêu</h4>
+      <p>
+        Trang web giới thiệu hoạt động, môn học và các thông tin của trường.
+        Mong muốn lan tỏa tinh thần học tập tích cực.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Điều hướng</h4>
+      <ul>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="hoatdong.html">Hoạt động</a></li>
+        <li><a href="monhoc.html">Môn học</a></li>
+        <li><a href="dangky.html">Đăng ký</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Liên hệ</h4>
+      <p>Địa chỉ: tổ 4,khu 4, phường Tân Uyên, TP Hồ Chí Minh</p>
+      <p>Email: truonghvnbd@gmail.com</p>
+      <p>Điện thoại: 02743656357</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Kết nối</h4>
+      <div class="social-icons">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">▶️</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Ngôi trường mến yêu
+  </div>
+</footer>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>

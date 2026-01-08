@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title> Môn Học</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===== NỀN ĐỎ FULL ===== */
+body{
+    min-height:100vh;
+    background:radial-gradient(circle at top, #ff2b2b, #8b0000, #3b0000);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ===== TRANG CHỦ ===== */
+#home{
+    padding:40px 20px;
+}
+
+header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+header h1{
+    font-size:42px;
+    color:#ffd700;
+    text-shadow:0 0 20px red, 0 0 40px gold;
+}
+
+header p{
+    font-size:18px;
+    opacity:0.9;
+}
+
+.subjects{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+/* ===== Ô MÔN HỌC ===== */
+.card{
+    background:linear-gradient(135deg,#ff3b3b,#b30000);
+    color:white;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 15px 35px rgba(0,0,0,0.6);
+    position:relative;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.07);
+    box-shadow:0 25px 55px rgba(255,0,0,1);
+}
+
+.icon{
+    font-size:50px;
+    margin-bottom:10px;
+    text-shadow:0 0 15px gold;
+}
+
+/* ===== TRANG MÔN ===== */
+.page{
+    display:none;
+    min-height:100vh;
+    padding:60px 20px;
+    animation:fade 0.6s ease;
+}
+
+.page h1{
+    font-size:38px;
+    margin-bottom:20px;
+    color:#ffd700;
+    text-shadow:0 0 15px red;
+}
+
+.page p{
+    font-size:18px;
+    line-height:1.7;
+}
+
+.back{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 28px;
+    background:#ffd700;
+    color:#8b0000;
+    border-radius:30px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.back:hover{
+    background:white;
+    transform:scale(1.1);
+}
+
+/* ===== HIỆU ỨNG RIÊNG ===== */
+.math span{
+    font-size:32px;
+    animation:float 3s infinite;
+}
+
+@keyframes float{
+    50%{transform:translateY(-15px);}
+}
+
+.globe, .earth{
+    font-size:90px;
+    animation:spin 8s linear infinite;
+}
+
+@keyframes spin{
+    to{transform:rotate(360deg);}
+}
+
+.flash{
+    font-size:90px;
+    animation:blink 1.5s infinite;
+}
+
+@keyframes blink{
+    50%{opacity:0;}
+}
+
+/* ===== PHÁO HOA ===== */
+.firework{
+    position:fixed;
+    width:6px;
+    height:6px;
+    background:gold;
+    border-radius:50%;
+    pointer-events:none;
+    animation:explode 0.8s ease-out forwards;
+}
+
+@keyframes explode{
+    from{
+        transform:translate(0,0) scale(1);
+        opacity:1;
+    }
+    to{
+        transform:translate(var(--x),var(--y)) scale(0);
+        opacity:0;
+    }
+}
+
+/* ===== HIỆU ỨNG VÀO TRANG ===== */
+@keyframes fade{
+from{opacity:0;transform:scale(0.9);}
+    to{opacity:1;transform:scale(1);}
+}
+
+.history p{
+    animation:historyFade 3s infinite alternate;
+}
+
+@keyframes historyFade{
+    from{opacity:0.6;}
+    to{opacity:1;}
+}
+
+/* ===== HOA RƠI ===== */
+.flower{
+    position:fixed;
+    top:-30px;
+    font-size:24px;
+    pointer-events:none;
+    animation:fall linear forwards;
+    z-index:999;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== TRANG CHỦ ===== -->
+<div id="home">
+<header>
+    <h1>🧧  Môn Học 🧧</h1>
+    <p>Click môn học – Pháo hoa rực rỡ 🎆</p>
+</header>
+
+<section class="subjects">
+    <div class="card" onclick="openPage(event,'math')">
+        <div class="icon">🧮</div>Toán học
+    </div>
+    <div class="card" onclick="openPage(event,'literature')">
+        <div class="icon">📖</div>Ngữ văn
+    </div>
+    <div class="card" onclick="openPage(event,'english')">
+        <div class="icon">🌍</div>Tiếng Anh
+    </div>
+    <div class="card" onclick="openPage(event,'it')">
+        <div class="icon">💻</div>Tin học
+    </div>
+    <div class="card" onclick="openPage(event,'chemistry')">
+        <div class="icon">🧪</div>Hóa học
+    </div>
+    <div class="card" onclick="openPage(event,'physics')">
+        <div class="icon">⚡</div>Vật lý
+    </div>
+    <div class="card" onclick="openPage(event,'geography')">
+        <div class="icon">🗺️</div>Địa lý
+    </div>
+    
+   <div class="card" onclick="openPage(event,'history')">
+    <div class="icon">🏺</div>Lịch sử
+</div>
+    
+</section>
+</div>
+
+<!-- ===== CÁC TRANG MÔN ===== -->
+<div class="page math" id="math">
+<h1>🧮 Toán học</h1>
+<p>
+<span>1</span> <span>+</span> <span>2</span> <span>=</span> <span>3</span>
+</p>
+<div class="back" onclick="goHome()">⬅ Trang chủ</div>
+</div>
+
+<div class="page" id="literature">
+<h1>📖 Ngữ văn</h1>
+<p>“Văn học là nhân học” – nuôi dưỡng tâm hồn con người.</p>
+<div class="back" onclick="goHome()">⬅ Trang chủ</div>
+</div>
+
+<div class="page" id="english">
+<h1>🌍 Tiếng Anh</h1>
+<div class="globe">🌍</div>
+<p>Ngôn ngữ kết nối thế giới.</p>
+<div class="back" onclick="goHome()">⬅ Trang chủ</div>
+</div>
+
+<div class="page" id="it">
+<h1>💻 Tin học</h1>
+<p>console.log("Hello Future");</p>
+<div class="back" onclick="goHome()">⬅ Trang chủ</div>
+</div>
+
+<div class="page" id="chemistry">
+<h1>🧪 Hóa học</h1>
+<p>Khám phá phản ứng và vật chất xung quanh.</p>
+<div class="back" onclick="goHome()">⬅ Trang chủ</div>
+</div>
+
+<div class="page" id="physics">
+<h1>⚡ Vật lý</h1>
+<div class="flash">⚡</div>
+<p>Năng lượng và các định luật tự nhiên.</p>
+<div class="back" onclick="goHome()">⬅ Trang chủ</div>
+</div>
+
+<div class="page" id="geography">
+<h1>🗺️ Địa lý</h1>
+<div class="earth">🌍</div>
+<p>Khám phá Trái Đất và con người.</p>
+<div class="back" onclick="goHome()">⬅ Trang chủ</div>
+</div>
+
+<div class="page history" id="history">
+
+    <h1>🏺 Lịch sử</h1>
+    <p>
+        Lịch sử giúp chúng ta hiểu về cội nguồn dân tộc,  
+        trân trọng quá khứ và rút ra bài học cho tương lai.
+    </p>
+    <p>
+        🇻🇳 Những mốc son hào hùng của dân tộc Việt Nam  
+        là niềm tự hào và động lực cho thế hệ trẻ.
+    </p>
+
+    <div class="back" onclick="goHome()">⬅ Trang chủ</div>
+</div>
+
+
+<script>
+function openPage(e,id){
+    fireworks(e.clientX,e.clientY);
+    document.getElementById("home").style.display="none";
+    document.querySelectorAll(".page").forEach(p=>p.style.display="none");
+    document.getElementById(id).style.display="block";
+}
+
+function goHome(){
+    document.querySelectorAll(".page").forEach(p=>p.style.display="none");
+    document.getElementById("home").style.display="block";
+}
+
+/* PHÁO HOA */
+function fireworks(x,y){
+    for(let i=0;i<30;i++){
+        const f=document.createElement("div");
+        f.className="firework";
+        f.style.left=x+"px";
+        f.style.top=y+"px";
+        f.style.setProperty("--x",(Math.random()*200-100)+"px");
+        f.style.setProperty("--y",(Math.random()*200-100)+"px");
+        f.style.background=["gold","red","orange","yellow"][Math.floor(Math.random()*4)];
+        document.body.appendChild(f);
+        setTimeout(()=>f.remove(),800);
+    }
+}
+
+/* HOA RƠI */
+setInterval(()=>{
+    const flower=document.createElement("div");
+    flower.className="flower";
+
+    const flowers=["🌸","🌺","🌼","💮"];
+    flower.innerText=flowers[Math.floor(Math.random()*flowers.length)];
+
+    flower.style.left=Math.random()*100+"vw";
+    flower.style.animationDuration=5+Math.random()*5+"s";
+    flower.style.opacity=Math.random();
+
+    document.body.appendChild(flower);
+
+    setTimeout(()=>flower.remove(),10000);
+},600);
+
+</script>
+
+</body>
+</html>

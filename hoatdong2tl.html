@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Hoạt động 1</title>
+  <link rel="stylesheet" href="css/styles.css">
+     <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #acb6e5);
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.85);
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 30px rgba(0,0,0,0.25);
+        }
+
+        .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #4b6cb7;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        .quote {
+            margin: 40px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.9);
+            border-left: 6px solid #4b6cb7;
+            font-style: italic;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255,255,255,0.8);
+            font-size: 14px;
+            color: #666;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 30px;
+            background: #4b6cb7;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #182848;
+        }
+
+        .center {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="particles"></div>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Trang chủ</a></li>
+      <li><a href="hoatdong2.html">Hoạt động 2</a></li>
+      <li><a href="tailieu.html">Tài liệu</a></li>
+      <li><a href="dangky.html">Đăng ký</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+   <div class="container">
+    <div class="card">
+        <div class="icon">🌅</div>
+        <h3>Khởi động buổi sáng</h3>
+        <p>Bắt đầu ngày mới bằng việc đọc 10 phút, ghi lại 1 điều bạn tò mò và đặt câu hỏi cho bản thân.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🧠</div>
+        <h3>Học sâu – hiểu bản chất</h3>
+        <p>Không học thuộc máy móc, hãy vẽ sơ đồ tư duy và giải thích lại kiến thức theo cách của bạn.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🤝</div>
+        <h3>Học cùng bạn bè</h3>
+        <p>Trao đổi, tranh luận và cùng nhau giải quyết bài tập giúp kiến thức trở nên sống động hơn.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🎨</div>
+        <h3>Sáng tạo từ bài học</h3>
+        <p>Biến kiến thức thành tranh vẽ, video ngắn, infographic hoặc câu chuyện của riêng bạn.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🌙</div>
+        <h3>Tổng kết cuối ngày</h3>
+        <p>Viết nhật ký học tập: hôm nay bạn đã học được gì, chưa hiểu gì và ngày mai cần cải thiện điều gì?</p>
+    </div>
+</div>
+
+<div class="quote">
+    “Học tập không phải để hơn người khác, mà để hôm nay tốt hơn hôm qua.”
+</div>
+
+<div class="center">
+   <a href="hanhtrinh.html">
+    <button>Bắt đầu hành trình học tập</button>
+</a>
+</div>
+
+</main>
+
+<footer>
+    © 2026 | Trang HTML sáng tạo về hoạt động học tập | Thiết kế bởi Hoa Quả ✨
+</footer>
+
+</body>
+</html>
